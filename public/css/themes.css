@@ -1,0 +1,98 @@
+/* Theme Variables */
+
+/* Dark Theme (Default) */
+[data-theme="dark"],
+:root {
+    --color-bg: #1a1d2e;
+    --color-surface: #252836;
+    --color-surface-hover: #2d303e;
+    --color-border: #3d4049;
+    --color-text: #ffffff;
+    --color-text-muted: #a0a3b1;
+    --color-accent: #FF6B35;
+    --color-accent-hover: #ff8555;
+    --color-success: #10b981;
+    --color-danger: #ef4444;
+    --color-warning: #f59e0b;
+    --color-info: #3b82f6;
+}
+
+/* Blue Theme */
+[data-theme="blue"] {
+    --color-bg: #0f1729;
+    --color-surface: #1e3a8a;
+    --color-surface-hover: #1e40af;
+    --color-border: #2563eb;
+    --color-text: #ffffff;
+    --color-text-muted: #93c5fd;
+    --color-accent: #3b82f6;
+    --color-accent-hover: #60a5fa;
+    --color-success: #10b981;
+    --color-danger: #ef4444;
+    --color-warning: #f59e0b;
+    --color-info: #06b6d4;
+}
+
+/* Purple Theme */
+[data-theme="purple"] {
+    --color-bg: #1e1b2e;
+    --color-surface: #6b21a8;
+    --color-surface-hover: #7c3aed;
+    --color-border: #8b5cf6;
+    --color-text: #ffffff;
+    --color-text-muted: #e9d5ff;
+    --color-accent: #a855f7;
+    --color-accent-hover: #c084fc;
+    --color-success: #10b981;
+    --color-danger: #ef4444;
+    --color-warning: #f59e0b;
+    --color-info: #3b82f6;
+}
+
+/* Green Theme */
+[data-theme="green"] {
+    --color-bg: #0f2015;
+    --color-surface: #065f46;
+    --color-surface-hover: #047857;
+    --color-border: #059669;
+    --color-text: #ffffff;
+    --color-text-muted: #6ee7b7;
+    --color-accent: #10b981;
+    --color-accent-hover: #34d399;
+    --color-success: #22c55e;
+    --color-danger: #ef4444;
+    --color-warning: #f59e0b;
+    --color-info: #3b82f6;
+}
+
+/* Red Theme */
+[data-theme="red"] {
+    --color-bg: #2d1212;
+    --color-surface: #991b1b;
+    --color-surface-hover: #b91c1c;
+    --color-border: #dc2626;
+    --color-text: #ffffff;
+    --color-text-muted: #fca5a5;
+    --color-accent: #ef4444;
+    --color-accent-hover: #f87171;
+    --color-success: #10b981;
+    --color-danger: #dc2626;
+    --color-warning: #f59e0b;
+    --color-info: #3b82f6;
+}
+
+/* Teal Theme */
+[data-theme="teal"] {
+    --color-bg: #0d2328;
+    --color-surface: #0f766e;
+    --color-surface-hover: #0d9488;
+    --color-border: #14b8a6;
+    --color-text: #ffffff;
+    --color-text-muted: #5eead4;
+    --color-accent: #14b8a6;
+    --color-accent-hover: #2dd4bf;
+    --color-success: #10b981;
+    --color-danger: #ef4444;
+    --color-warning: #f59e0b;
+    --color-info: #3b82f6;
+}
